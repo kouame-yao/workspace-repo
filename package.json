@@ -1,6 +1,7 @@
 {
   "name": "my-turborepo",
   "private": true,
+  "packageManager": "npm@11.21.3",
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
