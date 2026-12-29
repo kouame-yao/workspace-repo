@@ -2,7 +2,7 @@ import { toDatysFormat } from "@repo/formats/formatDate";
 
 export default function Home() {
   const date = new Date();
-  console.log(toDatysFormat());
+  console.log();
 
-  return <div></div>;
+  return <div>{JSON.stringify(toDatysFormat())}</div>;
 }
